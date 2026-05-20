@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.library.integration.LibraryIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.273 s -- in com.example.library.integration.LibraryIntegrationTest
